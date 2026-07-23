@@ -165,4 +165,7 @@ Pull requests are welcome! For major changes, please open an issue first to disc
 
 - [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics)
 - OpenCV, FastAPI, Streamlit, Docker, PostgreSQL
+
 .
+
+
